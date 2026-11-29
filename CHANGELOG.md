@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-11-29
+
 ### Core library
 #### Added
 - `ILogger.Debug/Info/Warn/Error/Trace(const AFormat: string; const AArgs: array of const; const AException: Exception)`: a sixth overload per level for logging format arguments together with an exception, e.g. `Logger.Error('%s failed', [JobName], E)`. Until now a caller had to format the message itself and use the `(AMsg, AException)` overload. The level is checked before formatting, and a mismatched format string doesn't raise (`SafeFormat`, as for the other format overloads). Implemented in `TAbstractLogger` (and so in `TSimpleLogger`, `TStringsLogger` and `TLazLoggerLogger`), `TLog4DLogger` and `TNOPLogger` (#97).
@@ -101,7 +103,8 @@ Maintenance release; see the [full commit history](https://github.com/michaelJus
 ## [0.1.0] - 2016-02-13
 Initial releases. See the [full commit history](https://github.com/michaelJustin/slf4p/commits/1.0.2) for details.
 
-[Unreleased]: https://github.com/michaelJustin/slf4p/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/michaelJustin/slf4p/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/michaelJustin/slf4p/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/michaelJustin/slf4p/compare/v1.0.8...v1.1.0
 [1.0.8]: https://github.com/michaelJustin/slf4p/compare/v1.0.7...v1.0.8
 [1.0.7]: https://github.com/michaelJustin/slf4p/compare/v1.0.6...v1.0.7
